@@ -1,6 +1,6 @@
 # Lab Exam — Campus Parking Fees (Python + Git) 
 
-**Individual work · 2 hours · 100 points**
+**Individual work · 1 hour & 30 mins · 100 points**
 
 The campus parking office wants a program that records a driver's arrival
 and prints a receipt at the exit. A driver pays for each hour started.
