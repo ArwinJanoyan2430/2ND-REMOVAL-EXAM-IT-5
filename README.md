@@ -1,4 +1,4 @@
-# Lab Exam — Campus Parking Fees (Python + Git) · Set C
+# Lab Exam — Campus Parking Fees (Python + Git) 
 
 **Individual work · 2 hours · 100 points**
 
