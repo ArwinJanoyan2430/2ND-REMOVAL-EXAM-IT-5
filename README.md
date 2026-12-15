@@ -18,7 +18,7 @@ Your instructor will check your commit times.
 2. Clone your fork. Replace YOUR-USERNAME with your GitHub username.
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Campus-Parking-Laboratory-Exam-Set-C.git
+   git clone https://github.com/YOUR-USERNAME/Campus-Parking-Laboratory-Exam.git
    cd Campus-Parking-Laboratory-Exam-Set-C
    ```
 
