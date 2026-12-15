@@ -19,7 +19,7 @@ Your instructor will check your commit times.
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/Campus-Parking-Laboratory-Exam.git
-   cd Campus-Parking-Laboratory-Exam-Set-C
+   cd Campus-Parking-Laboratory-Exam
    ```
 
 3. Set your real full name and the email you use for GitHub in this repository.
