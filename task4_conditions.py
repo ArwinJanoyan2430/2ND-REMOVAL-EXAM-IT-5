@@ -30,8 +30,60 @@
 #
 # Use input() without prompts. Print exactly three lines.
 
-permit = input()
+permit = input().strip()
 parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+if permit == 'faculty':
+    discountPercent = parking_fee * 0.30
+
+    if discountPercent > 40:
+        disc = 40
+        amountDue = parking_fee - disc
+        print(f"Discount: {disc}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print("Payment Ok")
+        else:
+            print("Insufficient Payment")
+    else:
+        amountDue = parking_fee - discountPercent
+        print(f"Discount: {discountPercent}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print("Payment Ok")
+        else:
+            print("Insufficient Payment")
+    
+elif permit == 'student':
+    discountPercent = parking_fee * 0.20
+    if discountPercent > 40:
+        disc = 40
+        amountDue = parking_fee - disc
+        print(f"Discount: {disc}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print("Payment Ok")
+        else:
+            print("Insufficient Payment")
+    else:
+        amountDue = parking_fee - discountPercent
+        print(f"Discount: {discountPercent}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print("Payment Ok")
+        else:
+            print("Insufficient Payment")
+else:
+    print(f"Discount: 0")
+    print(f"Amount due: {parking_fee}")
+    if payment >= parking_fee:
+        print("Payment Ok")
+    else:
+        print("Insufficient Payment")
+
+
+
+
