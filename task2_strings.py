@@ -34,3 +34,15 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+clean_first_name = first_name.strip()
+clean_last_name = last_name.strip()
+clean_plate = plate.strip()
+clean_area = area.strip().title()
+clean_slot = slot.strip()
+
+
+
+print(f"Driver: {clean_first_name.title()} {clean_last_name.title()}")
+print(f"Plate: {clean_plate.upper().replace("-", "")}")
+print(f"Location: {clean_area} / {clean_slot.upper()}")
+print(f"TIcket: {clean_first_name[0].upper()}{clean_last_name[0].upper()}-{clean_plate[-3:]}")
