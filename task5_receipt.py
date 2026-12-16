@@ -47,3 +47,81 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+clean_first_name = first_name.strip()
+clean_last_name = last_name.strip()
+clean_plate = plate.strip()
+
+
+print(f"Driver: {clean_first_name.title()} {clean_last_name.title()}")
+print(f"Plate: {clean_plate.upper().replace("-", "")}")
+print(f"Ticket: {clean_first_name[0].upper()}{clean_last_name[0].upper()}-{clean_plate[-3:]}")
+
+removePHP = rate_text.upper().replace("PHP", "").strip()
+rate = float(removePHP)
+
+hour = minutes // 60
+mins = minutes % 60
+hour_billed = round(hour, 2)
+
+if mins != 0:
+    hour_billed += 1
+
+parking_fee = rate * (hour_billed)
+
+print(f"Duration: {hour}h {mins}m")
+print(f"Hours billed: {hour_billed}")
+print(f"Parking fee: {parking_fee}")
+
+
+if permit == 'faculty':
+    discountPercent = parking_fee * 0.30
+
+    if discountPercent > 40:
+        disc = 40
+        amountDue = parking_fee - disc
+        print(f"Discount: {disc}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print(f"Paid: {payment}")
+            print(f"Change: {payment - amountDue}")
+        else:
+            print("Insufficient Payment")
+    else:
+        amountDue = parking_fee - discountPercent
+        print(f"Discount: {discountPercent}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print(f"Paid: {payment}")
+            print(f"Change: {payment - amountDue}")
+        else:
+            print("Insufficient Payment")
+    
+elif permit == 'student':
+    discountPercent = parking_fee * 0.20
+    if discountPercent > 40:
+        disc = 40
+        amountDue = parking_fee - disc
+        print(f"Discount: {disc}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print(f"Paid: {payment}")
+            print(f"Change: {payment - amountDue}")
+        else:
+            print("Insufficient Payment")
+    else:
+        amountDue = parking_fee - discountPercent
+        print(f"Discount: {discountPercent}")
+        print(f"Amount due: {amountDue}")
+        if payment >= amountDue:
+            print(f"Paid: {payment}")
+            print(f"Change: {payment - amountDue}")
+        else:
+            print("Insufficient Payment")
+else:
+    print(f"Discount: 0")
+    print(f"Amount due: {parking_fee}")
+    if payment >= parking_fee:
+            print(f"Paid: {payment}")
+            print(f"Change: {payment - amountDue}")
+    else:
+        print("Insufficient Payment")
